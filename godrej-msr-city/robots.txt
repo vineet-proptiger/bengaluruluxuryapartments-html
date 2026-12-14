@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bengaluruluxuryapartments.co.in/godrej-msr-city/sitemap.xml
