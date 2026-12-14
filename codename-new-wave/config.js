@@ -20,8 +20,8 @@ window.PROJECT_NAME = "Codename New Wave";
 window.PROJECT_SHORT_NAME = "Codename New Wave";
 window.DEVELOPER_NAME = "Trifecta Projects";
 window.CITY_ID = "1";
-window.CITY_DISPLAY = "Bengaluru"; 
-window.CITY_SLUG = "bengaluru";
+window.CITY_DISPLAY = "Bangalore"; 
+window.CITY_SLUG = "bangalore";
 window.PROJECT_LOCATION = "Kodathi, Off Sarjapur Road, Bengaluru";  
 window.PROJECT_PRICE = "1.1 Cr*";
 window.PROJECT_CONFIG = "2, 2.5 & 3 BHK Residences";
@@ -29,7 +29,7 @@ window.PROJECT_STATUS = "Pre-Launch";
 window.RERA_NO = "Coming Soon";
 
 
-window.SHEET_NAME = "Bengaluru";
+window.SHEET_NAME = "Bangalore";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
